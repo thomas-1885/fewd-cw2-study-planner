@@ -1,0 +1,13 @@
+{
+  "name": "student-study-planner",
+  "private": true,
+  "description": "Student Study Planner – React front end and Express API",
+  "scripts": {
+    "postinstall": "npm install --prefix server && npm install --prefix study-planner-frontend",
+    "seed": "npm run seed --prefix server",
+    "dev": "concurrently -n api,web -c blue,magenta \"npm start --prefix server\" \"npm run dev --prefix study-planner-frontend\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.0"
+  }
+}
